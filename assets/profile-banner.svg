@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ankit Jadoun — Full-Stack Developer</title>
+  <desc id="desc">A dark blue gradient banner with teal details and a subtle grid.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="58%" stop-color="#10243b" />
+      <stop offset="100%" stop-color="#123b52" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#20d6c2" stop-opacity=".30" />
+      <stop offset="100%" stop-color="#20d6c2" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#b9e7f4" stroke-opacity=".10" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)" />
+  <rect width="1200" height="300" rx="24" fill="url(#grid)" />
+  <circle cx="1030" cy="48" r="260" fill="url(#glow)" />
+  <path d="M710 300 1050 0M835 300 1175 0M960 300 1200 80" fill="none" stroke="#6fe8d3" stroke-opacity=".17" stroke-width="2" />
+  <path d="M72 230H188" stroke="#35ddc5" stroke-width="4" stroke-linecap="round" />
+  <text x="72" y="102" fill="#f4f8fc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="1.5">ANKIT JADOUN</text>
+  <text x="72" y="158" fill="#d8e7f2" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="4">FULL-STACK DEVELOPER</text>
+  <text x="72" y="205" fill="#a8c5d8" font-family="Segoe UI, Arial, sans-serif" font-size="19">React · Node.js · TypeScript · MongoDB</text>
+</svg>
